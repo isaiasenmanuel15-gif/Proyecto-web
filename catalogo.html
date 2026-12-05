@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador del catálogo</title>
+    <link rel="stylesheet" href="catalogo.css">
+</head>
+<body>
+
+    <main class="catalogo">
+        <h1>Catálogo de productos</h1>
+        <p>Busca y filtra los productos disponibles.</p>
+
+        <section class="filtros">
+            <div>
+                <label for="busqueda">Buscar producto:</label>
+                <input type="text" id="busqueda"
+                    placeholder="Escribe el nombre del producto...">
+            </div>
+
+            <div>
+                <label for="categoria">Categoría:</label>
+                <select id="categoria">
+                    <option value="">Todas las categorías</option>
+                    <option value="frutas">Frutas</option>
+                    <option value="verduras">Verduras</option>
+                    <option value="otros">Otros productos</option>
+                </select>
+            </div>
+
+            <button type="button">Limpiar filtros</button>
+        </section>
+
+        <div class="mensaje-error" hidden>
+            No se encontraron productos.
+        </div>
+
+        <div class="mensaje-exito" hidden>
+            Productos encontrados correctamente.
+        </div>
+
+        <section class="componente-dinamico">
+            <h2>Resultados del catálogo</h2>
+            <p>Los productos encontrados aparecerán aquí.</p>
+        </section>
+    </main>
+
+</body>
+</html>
