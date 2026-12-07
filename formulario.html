@@ -7,6 +7,7 @@
     <title>Proyecto Web - Formulario</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/png" href="iconoss.png">
+    <script src="app.js" defer></script>
 </head>
 <body>
 
@@ -24,7 +25,7 @@
 
         <p>Completa el siguiente formulario.</p>
 
-        <form>
+        <form id="form-contacto" novalidate>
             <label for="nombre">Nombre:</label>
             <input type="text" id="nombre" name="nombre"
                    placeholder="Escribe tu nombre">
@@ -38,8 +39,10 @@
                       rows="5"
                       placeholder="Escribe tu mensaje"></textarea>
 
-            <button type="button">Enviar mensaje</button>
+            <button type="submit">Enviar mensaje</button>
         </form>
+
+        <div id="mensajes-formulario" aria-live="polite"></div>
     </main>
 
     <footer>
