@@ -21,3 +21,18 @@ function validarFormulario(datos, camposObligatorios, campoCorreo) {
 
   return errores;
 }
+function filtrarCatalogo(termino, selectorProductos) {
+    const productos = document.querySelectorAll(selectorProductos);
+
+    const busqueda = String(termino ?? "").trim().toLowerCase();
+
+    productos.forEach(producto => {
+        const nombre = producto.textContent.toLowerCase();
+
+        if (nombre.includes(busqueda)) {
+            producto.style.display = "";
+        } else {
+            producto.style.display = "none";
+        }
+    });
+}
