@@ -21,6 +21,8 @@ function validarFormulario(datos, camposObligatorios, campoCorreo) {
 
   return errores;
 }
+
+// FUNCIÓN 3: FILTRO DE BÚSQUEDA DEL CATÁLOGO
 function filtrarCatalogo(termino, selectorProductos) {
     const productos = document.querySelectorAll(selectorProductos);
 
